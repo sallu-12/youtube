@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "gilroy";
+
+
+
+}
+#main{
+    width: 100%;
+}
+#page1{
+    width: 100%;
+    background-color: #FF5200;
+    padding-top: 25px;
+
+}
+
+#nav{
+    display: flex;
+   
+    align-items: center;
+    
+    padding-left: 180px;
+     height: 8vh;
+   
+
+}
+
+#nav h1{
+ margin-right: 450px;
+ color: white;
+}
+#nav a{
+    margin: 18px;
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;
+}
+#nav button{
+  margin: 10px 50px;
+  height: 5vh;
+  width: 7vw;
+  justify-content: space-between;
+ border: 2px solid black;
+ border-radius: 5px;
+font-size: 1vw;
+font-weight: bolder;
+
+}
+
+#nav #btn1{
+   background-color: transparent; 
+    width: 8vw;
+}
+#nav #btn2{
+   background-color: black; 
+   color: white;
+   
+}
+#main2-div h2{
+    text-align: center;
+    width: 100%;
+    font-size: 3vw;
+    color: white;
+    margin-top: 8vw;
+}
+input{
+    width: 18vw;
+    height: 3.5vw;
+    text-align: center;
+    border-radius: 12px;
+    margin: 8px;
+    margin-top: 2vw;
+   font-size: medium;
+   
+}
+#main2-div  #inp2{
+    text-align: left;
+    width: 30vw;
+    padding-left: 20px;
+
+}
+#main2-div #inpp1{
+    margin-left: 25vw;
+  
+}
+#icon1{
+    position: absolute;
+    margin-top: 47px;
+  margin-left: 22px;
+  font-size: larger;
+  object-fit: cover;
+  color: #FF5200;
+ 
+}
+#icon2{
+    position: absolute;
+    margin-top: 46px;
+  margin-left:250px;
+  font-size: larger;
+  object-fit: cover;
+  color:black;
+  width: 10px;
+  font-size: x-large;
+ 
+ 
+
+}
+#icon3{
+    position: absolute;
+    margin-top: 47px;
+  margin-left:28vw;
+  font-size: larger;
+  object-fit: cover;
+  color:black;
+  width: 10px;
+  font-size: large;
+ 
+ 
+}
+
+#page1 #img1{
+    height: 32vw;
+    width: 15vw;
+    
+    position: absolute;
+    top: 7vw;
+    
+}
+#page1 #img2{
+    height: 32vw;
+    width: 15vw;
+
+    position: absolute;
+     
+right: 0;
+top: 7vw;
+
+}
+#page1 #img3{
+    height: 25vw;
+    width: 38vw;
+   margin-left: 12vw;
+
+ 
+
+}
+#page1 #img4{
+    height: 25vw;
+    width: 38vw;
+   
+
+ 
+
+}
+#img3-4{
+    display: flex;
+}
